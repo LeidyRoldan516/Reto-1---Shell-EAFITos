@@ -1,0 +1,11 @@
+# Compilados
+build/
+*.o
+
+# Archivos de pruebas
+.gitkeep
+pruebas/*.txt
+
+# Temporales
+*.swp
+*.tmp
